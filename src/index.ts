@@ -6,3 +6,5 @@ export function healthCheck(): { status: string; timestamp: string } {
     timestamp: new Date().toISOString(),
   };
 }
+
+export { default } from "./app.js";
