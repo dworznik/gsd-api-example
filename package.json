@@ -21,5 +21,9 @@
     "prettier": "^3.8.1",
     "typescript": "^5.9.3",
     "vitest": "^4.1.0"
+  },
+  "dependencies": {
+    "effect": "^3.20.0",
+    "hono": "^4.12.8"
   }
 }
